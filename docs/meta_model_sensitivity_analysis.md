@@ -45,7 +45,7 @@ To assess whether these specification variations impact the headline negative re
 
 ## 3. Empirical Results
 
-The table below reports out-of-sample incremental value metrics ($\Delta\text{AUROC} = \text{AUROC}_{\text{aug}} - \text{AUROC}_{\text{base}}$ and $\Delta\text{Log-Loss} = \text{Log-Loss}_{\text{aug}} - \text{Log-Loss}_{\text{base}}$), averaged across seeds $42, 123, 777$ ($\text{mean} \pm \text{std}$):
+The table below reports out-of-sample incremental value metrics ($`\Delta\text{AUROC} = \text{AUROC}_{\text{aug}} - \text{AUROC}_{\text{base}}`$ and $`\Delta\text{Log-Loss} = \text{Log-Loss}_{\text{aug}} - \text{Log-Loss}_{\text{base}}`$), averaged across seeds $42, 123, 777$ ($\text{mean} \pm \text{std}$):
 
 | Evaluation Population | Specification (Window $\times$ Scaling) | $\Delta \text{AUROC}$ ($\text{Mean} \pm \text{Std}$) | $\Delta \text{Log-Loss}$ | Epistemic Beats Conf ($\Delta \text{AUC} > 0$) |
 |---|---|---|---|---|
