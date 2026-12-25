@@ -30,8 +30,8 @@ $$
 
 where:
 
-- \(i\) is the company,
-- \(q\) is the reporting quarter,
+- $`i`$ is the company,
+- $`q`$ is the reporting quarter,
 - $t_e$ is the disclosure/call event timestamp or conservative event date,
 - $D_{i,q}$ is the transcript and/or earnings release known at that event.
 
@@ -43,9 +43,9 @@ The first deterministic gate asks whether the earnings transcript helps identify
 
 Use the independently verified close-to-close earnings reaction:
 
-\[
+$$
 r^{(1)}_{i,q} = \frac{P_{i,D+1}^{close}}{P_{i,D-1}^{close}} - 1.
-\]
+$$
 
 Define the downside-event label using a threshold estimated from the training period only:
 
@@ -53,7 +53,7 @@ $$
 y_{i,q}=\mathbf{1}[r^{(1)}_{i,q} \le \tau],
 $$
 
-where \(\tau\) is the training-set return quantile corresponding to a target positive rate of 20% by default. Freeze \(\tau\) before evaluating later periods.
+where $`\tau`$ is the training-set return quantile corresponding to a target positive rate of 20% by default. Freeze $`\tau`$ before evaluating later periods.
 
 Why start here:
 
