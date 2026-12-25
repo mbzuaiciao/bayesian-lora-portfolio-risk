@@ -35,7 +35,10 @@ The project originated from the hypothesis that adapting pre-trained financial l
 Standard Low-Rank Adaptation (LoRA) freezes the base language model and trains low-rank parameter matrices $W = W_0 + \frac{\alpha}{r} B A$. While computationally efficient, deterministic LoRA yields a single point estimate of adapter parameters, leaving the model vulnerable to silent overconfidence on unfamiliar text, regime changes, and out-of-distribution corporate disclosures.
 
 The hypothesized causal chain was:
-$$\text{Financial Text } D_{i,t} \longrightarrow \text{Bayesian Model } \mathbf{w} \sim q_\theta(\mathbf{w}) \longrightarrow \text{Posterior Epistemic Variance } \sigma^2_{\text{epi}} \longrightarrow \text{Selective Filtering / Risk Penalty } e^{-\lambda u} \longrightarrow \text{Downstream Capital Protection}$$
+
+$$
+\text{Financial Text } D_{i,t} \longrightarrow \text{Bayesian Model } \mathbf{w} \sim q_\theta(\mathbf{w}) \longrightarrow \text{Posterior Epistemic Variance } \sigma^2_{\text{epi}} \longrightarrow \text{Selective Filtering / Risk Penalty } e^{-\lambda u} \longrightarrow \text{Downstream Capital Protection}
+$$
 
 Under this hypothesis, when corporate text displays novel linguistic phrasing, unfamiliar management tone, or anomalous financial context, the variational posterior across adapter samples would diverge, resulting in elevated prediction variance ($\sigma^2_{\text{epi}}$). That elevated uncertainty could then serve as an operational safety valve: positions with high model risk would be systematically down-weighted or selectively avoided, protecting the portfolio from large downside shocks.
 

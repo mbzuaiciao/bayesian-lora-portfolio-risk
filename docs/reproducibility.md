@@ -37,7 +37,7 @@ uv run python scripts/verify_reproducibility.py
 This automated clean-clone check:
 1. Validates that all 27 committed result summary JSON files under `results/` are non-empty and well-formed.
 2. Verifies statistical invariants across development, holdout, concentration-control, model-risk penalty, and subgroup shift summaries.
-3. Confirms that all mathematical relationships (e.g., $\Delta\text{AUROC} = \text{AUROC}_{\text{aug}} - \text{AUROC}_{\text{base}}$) hold exactly across committed outputs.
+3. Confirms that all mathematical relationships (e.g., $`\Delta\text{AUROC} = \text{AUROC}_{\text{aug}} - \text{AUROC}_{\text{base}}`$) hold exactly across committed outputs.
 4. Requires **zero** untracked local artifacts, passing reliably in CI environments from a fresh `git clone`.
 
 ### Tier 2: Deep Local-Artifact Recomputation (`--deep`)

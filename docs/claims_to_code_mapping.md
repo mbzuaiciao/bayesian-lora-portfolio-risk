@@ -31,7 +31,7 @@ The following **conclusion-critical code** lived entirely in `scripts/` without 
 3. **Effective Number of Positions ($N_{\text{eff}}$):** Inverse Herfindahl index calculation $1 / \sum w_i^2$.
 4. **Concentration matching algorithm:** Monotonic power-transformation $\gamma$-bisection to match $N_{\text{eff}}$ without outcome leakage.
 5. **Model-risk penalty evaluation:** Exponential weighting $w \cdot e^{-\lambda u}$, gross normalization, and grid calibration.
-6. **Incremental error meta-model:** Logistic regression ($u_{\text{conf}}$ vs $u_{\text{conf}} + \log(\sigma^2_{\text{epi}})$) evaluating out-of-sample $\Delta$AUROC and $\Delta$log-loss.
+6. **Incremental error meta-model:** Logistic regression ($u_{\text{conf}}$ vs $`u_{\text{conf}} + \log(\sigma^2_{\text{epi}})`$) evaluating out-of-sample $\Delta$AUROC and $\Delta$log-loss.
 7. **Subgroup shift definition logic:**
    - Unseen companies: strict exclusion of symbols seen in pre-2022 records.
    - Sparse history companies: thresholding on count of pre-2022 occurrences ($\le 4$).
